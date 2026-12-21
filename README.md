@@ -74,8 +74,10 @@ responsive design and product security.
 <!--START_SECTION:hackatime-->
 ```text
 Languages:
+JSON      7m 47s   █████████████████████████  100.00%
 
 Projects:
+unknown   7m 47s   █████████████████████████  100.00%
 ```
 <!--END_SECTION:hackatime-->
 
